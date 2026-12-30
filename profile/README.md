@@ -6,7 +6,7 @@
 
 <p align="center"><sub>For Macs with Apple silicon, macOS 14 or later. iPhone app coming soon.</sub></p>
 
-<p><a href="https://wellcraft.eu"><img src="allenamento-en.webp" alt="Training. Plans, live sessions, running, mobility, timers." width="50%"><img src="nutrizione-en.webp" alt="Nutrition. Meals, macros, recipes, pantry and shopping." width="50%"><img src="salute-en.webp" alt="Health. Visits, deadlines, readings and documents, on your Mac." width="50%"><img src="diario-en.webp" alt="Journal. How you are today, sleep, and room to write." width="50%"></a></p>
+<p><a href="https://wellcraft.eu"><img src="allenamento-en.webp" alt="Training. Plans, live sessions, running, mobility, timers." width="50%" align="top"><img src="nutrizione-en.webp" alt="Nutrition. Meals, macros, recipes, pantry and shopping." width="50%" align="top"><img src="salute-en.webp" alt="Health. Visits, deadlines, readings and documents, on your Mac." width="50%" align="top"><img src="diario-en.webp" alt="Journal. How you are today, sleep, and room to write." width="50%" align="top"></a></p>
 
 <p><a href="https://github.com/wellcraft-app/wellcraft#your-data-stays-yours"><img src="dati-en.webp" alt="Your data stays yours. No account, no servers of ours. If you sync, it is encrypted." width="100%"></a></p>
 
